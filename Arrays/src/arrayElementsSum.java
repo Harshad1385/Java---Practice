@@ -20,7 +20,9 @@ public class arrayElementsSum {
 				System.out.print(numbers [i][j] +" ");
 				sum = sum + numbers[i][j];
 			}
+			System.out.println();
 		}
+		
 		System.out.println("Sum = "+sum);
 	}
 
