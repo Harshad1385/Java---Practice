@@ -1,1 +1,1 @@
-Java basic tutorial for practice. 
+Java basic tutorial practice. 
